@@ -1,0 +1,14 @@
+{
+  "name": "claude-usage-widget-dev",
+  "private": true,
+  "description": "Renders the Scriptable widget in headless Chromium with mocked Scriptable APIs.",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs ../claude-usage-widget.js out",
+    "showcase": "node showcase.mjs ../claude-usage-widget.js ../docs/preview.png nb-NO"
+  },
+  "devDependencies": {
+    "@fontsource/nunito": "^5.1.0",
+    "playwright": "^1.49.0"
+  }
+}
